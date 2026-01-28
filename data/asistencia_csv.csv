@@ -1,0 +1,5 @@
+id,nombres,area,ingreso,egreso,estado
+1,carlos miranda,contabilidad,2023-05-04T07:30:00,2023-05-04T16:00,ASISTIO
+2,paola flores,proyectos,2023-05-04T08:30:00,2023-05-04T16:00,FALTA
+2,susan alvarado,proyectos,2023-05-04T08:10:00,2023-05-04T16:00,TARDANZA
+2,federico gomez,proyectos,2023-05-04T07:45:00,2023-05-04T16:00,ASISTIO
